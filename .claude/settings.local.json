@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s http://localhost:3000/health)",
+      "PowerShell(netstat -ano)",
+      "PowerShell(taskkill /PID 2808 /F)"
+    ]
+  }
+}

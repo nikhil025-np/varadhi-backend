@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "14400e71-872a-479a-8bd4-0af215ed7a3e"
+      }
+    },
+    "android": {
+      "package": "nikhilpurohit.varadhibackend"
+    }
+  }
+}

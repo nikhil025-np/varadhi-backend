@@ -1,0 +1,27 @@
+{
+  "name": "varadhi-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Varadhi Club - B2B corporate commute sharing platform",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "db:migrate": "node supabase/migrate.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "expo": "^55.0.25",
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.1.5",
+    "helmet": "^7.1.0",
+    "node-cron": "^4.2.1",
+    "razorpay": "^2.9.6",
+    "resend": "^3.2.0",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
